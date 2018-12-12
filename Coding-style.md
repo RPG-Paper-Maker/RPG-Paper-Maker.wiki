@@ -106,6 +106,19 @@ You should also separate each methods with the following comment line:
 
 Check out the [Qt coding style](https://wiki.qt.io/Qt_Coding_Style).
 
+Here are some supplements:
+
+### Variables
+
+* Class variables should start with `m_`. Example: `m_myVariable`.
+* Constant variables: use upper-case and underscore. Example: `MY_VARIABLE`.
+
+### Cast
+
+* Don't use old style: `(int) myVariable`
+* Primitives: `static_cast<int>(myVariable)`
+* Pointers: `reinterpret_cast<MyClass*>(myVariable)`
+
 # Javascript files
 
 In progress...
