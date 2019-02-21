@@ -27,4 +27,4 @@ Note: using `initializeNumberVariable` method here but can be any kind of other 
 
 Model reprensented by a SystemPlaySong object.
 
-    widget->initialize(model, SongKind::Music, nullptr, nullptr);
+    widget->initialize(model);
