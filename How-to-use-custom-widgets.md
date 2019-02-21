@@ -25,7 +25,6 @@ Note: using `initializeNumberVariable` method here but can be any kind of other 
 
 # WidgetSong
 
-Model reprensented by a EventCommand * object.
+Model reprensented by a SystemPlaySong object.
 
     widget->initialize(model, SongKind::Music, nullptr, nullptr);
-    connect(widget, SIGNAL(updated()), this, SLOT(what_to_do()));
