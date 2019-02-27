@@ -19,9 +19,11 @@ Note: using `initializeNumberVariable` method here but can be any kind of other 
 
 ### Anywhere else
 
-    panel->initializeNumberVariable(); // Init the kind of panel
-    panel->initializeModel(model); // Link it to the PrimitiveValue model
-    panel->updateModel(); // Sync PrimitiveValue model to the UI
+    panel->initializeNumberVariableAndUpdate(model);
+
+    panel->initializeDataBaseCommandId(model);
+
+    panel->initializeMessageAndUpdate(model);
 
 # WidgetSong
 
