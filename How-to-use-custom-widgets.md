@@ -15,13 +15,16 @@ Note: using `initializeNumberVariable` method here but can be any kind of other 
     panel->initializeNumberVariable();
     panel->initializeCommand(command, i);
 
+
     panel->getCommand(command);
 
 ### Anywhere else
 
     panel->initializeNumberVariableAndUpdate(model);
 
+
     panel->initializeDataBaseCommandId(model);
+
 
     panel->initializeMessageAndUpdate(model);
 
