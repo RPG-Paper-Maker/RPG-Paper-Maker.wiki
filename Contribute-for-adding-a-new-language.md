@@ -18,7 +18,7 @@ Here is an example of french translation with [translations-fr.json](https://git
     * Update [languages.json](https://github.com/RPG-Paper-Maker/RPG-Paper-Maker/blob/develop/EditorApp/Content/translations/languages.json)
     * Create a Pull Request!
 * **If you are NOT familiar with github**:
-    * Copy this whole text in an empty file named `translations-[YOUR_LANG].json` (example: `translations-en.json`) : [https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/EditorApp/Content/translations/translations-eng.json](https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/EditorApp/Content/translations/translations-eng.json)
+    * Got to [https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/EditorApp/Content/translations/translations-eng.json](https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/EditorApp/Content/translations/translations-eng.json) and right click anywhere in the page > `Save as...` and name the file `translations-[YOUR_LANG].json` (example: `translations-fr.json`)
     * Edit your new file with the appropriate translations
     * [Join Discord server](https://discordapp.com/invite/QncEnCE)
     * Share your file on #github-dev channel!
