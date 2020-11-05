@@ -4,6 +4,8 @@
 * **French**
 * **Espanol**
 * **Português (Brasil)**
+* **Japanese**
+* **Chinese**
 
 If you want to contribute and help us to translate the engine in another language, please follow this guide:
 
