@@ -27,4 +27,4 @@ Here is an example of french translation with [translations-fr.json](https://git
     * Go to [https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/Steam/translations/steam-description-en.txt](https://raw.githubusercontent.com/RPG-Paper-Maker/RPG-Paper-Maker/develop/Steam/translations/steam-description-en.txt) and right click anywhere in the page > `Save as...` and name the file `steam-description-[YOUR_LANG].json` (example: `steam-description-fr.json`)
     * Translate this Steam description
     * [Join Discord server](https://discordapp.com/invite/QncEnCE)
-    * Share your files on #github-dev channel!
+    * Share your files on #languages channel!
