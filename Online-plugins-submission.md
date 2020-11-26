@@ -33,10 +33,13 @@ Your should also edit the `Plugins/package.json` and add your plugin name in the
 
 ## The pull request
 
-When your edit is done, push it (always in your branch). Finally, just propose you branch as a new pull request in the original project. The pull request should absolutely contain the following description:
+When your edit is done, push it (always in your branch). Finally, just propose you branch as a new pull request in the original project.
+
+The pull request name should be `[PLUGIN REQUEST] MyPluginName`.
+
+The pull request should absolutely contain the following description:
 
 Plugin description: `<describe here>`
-
 Plugin tutorial (how to use): `<describe here>`
 
 You should also send the `YourExampleProject/resources/app/Content` folder so we can quickly follow the plugin steps here.
