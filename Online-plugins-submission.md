@@ -17,7 +17,7 @@ git remote add rpm https://github.com/RPG-Paper-Maker/Game-Scripts.git
 Before wanting to change anything, you should first pull the develop progress in order to be sure that you have the most recent version of development:
 
 ```bash
-git pull rpm develop
+git pull --rebase rpm develop
 ```
 
 After that, you should create a branch for your plugin:
