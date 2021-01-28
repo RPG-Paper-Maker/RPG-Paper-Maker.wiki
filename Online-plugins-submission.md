@@ -20,12 +20,6 @@ Before wanting to change anything, you should first pull the develop progress in
 git pull --rebase rpm develop
 ```
 
-After that, you should create a branch for your plugin:
-
-```bash
-git checkout -b <choose_a_branch_name>
-```
-
 ## Plugin content
 
 In RPG Paper Maker, in your plugin export tab, choose to export the plugin in your fork in `Plugins`.
