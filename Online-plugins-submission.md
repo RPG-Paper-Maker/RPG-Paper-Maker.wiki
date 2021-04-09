@@ -31,10 +31,4 @@ When your edit is done, push it (always in your branch). Finally, just propose y
 
 The pull request name should be `[PLUGIN REQUEST] MyPluginName`.
 
-The pull request should absolutely contain the following description:
-
-Plugin description: `<describe here>`
-
-Plugin tutorial (how to use): `<describe here>`
-
-You should also send the `YourExampleProject/resources/app/Content` folder so we can quickly follow the plugin steps here.
+If necessary, you should also send the `YourExampleProject/resources/app/Content` folder so we can quickly follow the plugin steps here.
