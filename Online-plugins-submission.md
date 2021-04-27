@@ -1,6 +1,15 @@
-## Getting started
+**/!\ After sending your plugin, the team will evaluate it and approve or reject it with the reasons. It is highly recommended to include a picture to your plugin (see in the edit plugins options).**
 
-**/!\ First, be sure that your plugin respect the RPG Paper Maker plugins Standard. After sending your plugin, the team will evaluate it and approve or reject it with the reasons.**
+## First method: using RPG Paper Maker Discord server
+
+You should join the Discord server here: [https://discord.com/invite/QncEnCE](https://discord.com/invite/QncEnCE). There is a channel named `#submit-plugins` were you can submit your plugins. The only thing that you need to put is a `.zip` containing the plugin folder with all your files:
+* `code.js`
+* `details.json`
+* (optional) `pic.png`
+
+If your plugin is rejected, you will receive a PM as soon as possible with a description of the problem. If all is OK, your plugin will be added and message will appear in the `#new-plugins` channel (and Facebook + Twitter) to promote your fresh plugin!
+
+## Second method: Send a PR on Github
 
 You will have to send a PR on github. First, be sure to be familiar with **git**, how to **fork a project** and how to **submit a pull request**.
 
@@ -20,12 +29,12 @@ Before wanting to change anything, you should first pull the develop progress in
 git pull --rebase rpm develop
 ```
 
-## Plugin content
+### Plugin content
 
 In RPG Paper Maker, in your plugin export tab, choose to export the plugin in your fork in `Plugins`.
 Your should also edit the `Plugins/package.json` and add your plugin name in the correct category.
 
-## The pull request
+### The pull request
 
 When your edit is done, push it (always in your branch). Finally, just propose you branch as a new pull request in the original project.
 
