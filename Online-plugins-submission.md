@@ -20,7 +20,7 @@ That means that you should:
 - Add a remote to the original project in order to always have access to the `develop` branch:
 
 ```bash
-git remote add rpm https://github.com/RPG-Paper-Maker/Game-Scripts.git
+git remote add rpm https://github.com/RPG-Paper-Maker/RPG-Paper-Maker.git
 ```
 
 Before wanting to change anything, you should first pull the develop progress in order to be sure that you have the most recent version of development:
