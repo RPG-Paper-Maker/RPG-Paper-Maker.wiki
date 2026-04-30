@@ -2,7 +2,7 @@
 
 * **English**
 * **French**
-* **German*
+* **German**
 * **Portuguese (Brasil)**
 * **Spanish**
 * **Italian**
