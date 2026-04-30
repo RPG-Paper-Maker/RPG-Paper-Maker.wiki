@@ -2,10 +2,16 @@
 
 * **English**
 * **French**
-* **Espanol**
-* **Português (Brasil)**
+* **German*
+* **Portuguese (Brasil)**
+* **Spanish**
+* **Italian**
+* **Polish**
+* **Ukranian**
+* **Russian**
 * **Japanese**
 * **Chinese**
+* **Korean**
 
 If you want to contribute and help us to translate the engine in another language, please follow this guide:
 
